@@ -1179,3 +1179,29 @@ dialog::backdrop {
 .search-foot {
   font-size: 11px;
 }
+
+/* Intake paused notice: static, readable without scripts. */
+.hub-paused-notice {
+  border-bottom: 1px solid var(--line);
+  background: var(--accent-soft, var(--soft, transparent));
+  color: var(--ink);
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.hub-paused-notice p {
+  margin: 0 auto;
+  max-width: 72rem;
+}
+.hub-paused-notice p + p {
+  margin-top: 0.2rem;
+}
+.hub-paused-notice a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.hub-paused-notice a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
