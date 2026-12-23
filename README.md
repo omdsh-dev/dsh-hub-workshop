@@ -1,5 +1,12 @@
 # DSH Hub Workshop
 
+> [!IMPORTANT]
+> **Intake paused (2026-12)**
+>
+> Intake and automatic discovery have not run since 2026-09-28, so the site's data stops on that date. New submission issues are on hold, and existing ones have not been reviewed. What happens to the Workshop next (narrowed, rebuilt, or retired) is still undecided; the decision will be posted in the pinned issue.
+>
+> Until then, plugin authors do not need to wait for intake: publish to npm or GitHub as usual, and users can install by following each plugin's own instructions.
+
 Plugin intake and current-baseline verification are documented in [INTAKE.md](INTAKE.md) and [INTAKE.zh.md](INTAKE.zh.md). The three integration modes are transactional Profile Bundle, managed Repository Plugin configuration, and guided integration; pending review is an independent review state.
 
 The public market, plugin Catalog, review projection, and immutable feed authority for the OMDSH ecosystem. The production site is [hub.omdsh.dev](https://hub.omdsh.dev/), with [hub.0.org.cn](https://hub.0.org.cn/) as a byte-equivalent fallback.
